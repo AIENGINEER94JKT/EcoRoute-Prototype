@@ -1,0 +1,6 @@
+{
+  "name": "EcoRoute",
+  "description": "AI-powered waste fleet command dashboard for Dinas Lingkungan Hidup DKI Jakarta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
